@@ -1,3 +1,5 @@
+# This is meant to evaluate the taste of Gpt-6.3 Astra and its native audio-understanding abilities
+
 # Sail | Red Planet
 
 Two unofficial orchestral remixes of AWOLNATION's *Sail*, inspired by the *For All Mankind* season 5 trailer.
