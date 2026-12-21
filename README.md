@@ -36,3 +36,7 @@ Run verification before editing. Omitting the version renders V6. Rendering writ
 Unofficial remix of Sail by AWOLNATION. Vocal source [10th Anniversary audio](https://www.youtube.com/watch?v=5SiJg43j2nk). Drum accents from the Apple TV trailer supplied for this project. [Piano reference](https://pianoletternotes.blogspot.com/2017/10/sail-by-awolnation.html).
 
 [Salamander Grand Piano V2](https://github.com/Tonejs/audio/tree/master/salamander) by Alexander Holm, retuned by Markus Fiedler, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Orchestral samples from [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios. Samples were trimmed, transposed, filtered and layered.
+
+## AI Contributors
+
+This project was developed with assistance from [ChatGPT](https://chatgpt.com/).
