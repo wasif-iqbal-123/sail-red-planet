@@ -39,4 +39,4 @@ Unofficial remix of Sail by AWOLNATION. Vocal source [10th Anniversary audio](ht
 
 ## AI Contributors
 
-This project was developed with assistance from [ChatGPT](https://chatgpt.com/).
+This project was developed with assistance from [ChatGPT](https://chatgpt.com/) and [Codex](https://github.com/codex).
